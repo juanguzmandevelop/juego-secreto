@@ -92,6 +92,17 @@ body {
     justify-content: center;
 }
 
+
+.button-reiniciar button{
+    display: flex;
+    justify-content: center;  
+    align-items: center;  
+    margin-top: 20px;  
+    width: 100%;  
+    text-align: center;  
+}
+
+
 /* Estilos de entrada de texto */
 .input-title {
     flex: 1;
